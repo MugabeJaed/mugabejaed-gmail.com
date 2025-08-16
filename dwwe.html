@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dr Joshua Lab Supplies - Premium medical laboratory equipment including microscopes, test kits, lab glassware, safety equipment and chemicals. Trusted supplier for hospitals, clinics and research facilities.">
+    <title>Dr Joshua Lab Supplies | Premium Laboratory Equipment</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Custom CSS for elements that need more precise styling */
+        .hero-image {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1579684385127-1ef15d508118?ixlib=rb-4.0.3');
+            background-size: cover;
+            background-position: center;
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+        .cart-item-remove:hover {
+            color: #ef4444;
+        }
+        .nav-link:hover {
+            border-bottom: 2px solid #3b82f6;
+        }
+        .category-card:hover {
+            background-color: #f0f9ff;
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i class="fas fa-flask text-blue-600 text-2xl"></i>
+                <a href="#home" class="text-xl font-bold text-blue-800">Dr  Joshua Lab Supplies</a>
+            </div>
+            
+            <!-- Mobile menu button -->
+            <button id="mobile-menu-button" class="md:hidden text-blue-800">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+            
+            <!-- Desktop Navigation -->
+            <div class="hidden md:flex space-x-8">
+                <a href="#home" class="nav-link text-blue-800 font-medium py-2">Home</a>
+                <a href="#products" class="nav-link text-blue-800 font-medium py-2">Products</a>
+                <a href="#about" class="nav-link text-blue-800 font-medium py-2">About Us</a>
+                <a href="#contact" class="nav-link text-blue-800 font-medium py-2">Contact</a>
+                <a href="#cart" class="nav-link text-blue-800 font-medium py-2 flex items-center">
+                    <i class="fas fa-shopping-cart mr-1"></i>
+                    <span id="cart-count" class="bg-blue-600 text-white text-xs rounded-full h-5 w-5 flex items-center justify-center ml-1">0</span>
+                </a>
+            </div>
+        </div>
+        
+        <!-- Mobile Navigation -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="container mx-auto px-4 py-2 flex flex-col">
+                <a href="#home" class="py-2 text-blue-800 border-b">Home</a>
+                <a href="#products" class="py-2 text-blue-800 border-b">Products</a>
+                <a href="#about" class="py-2 text-blue-800 border-b">About Us</a>
+                <a href="#contact" class="py-2 text-blue-800 border-b">Contact</a>
+                <a href="#cart" class="py-2 text-blue-800 flex items-center">
+                    <i class="fas fa-shopping-cart mr-2"></i> Cart
+                    <span id="mobile-cart-count" class="bg-blue-600 text-white text-xs rounded-full h-5 w-5 flex items-center justify-center ml-2">0</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="hero-image min-h-[500px] flex items-center text-white">
+            <div class="container mx-auto px-4 py-16">
+                <div class="max-w-2xl bg-black bg-opacity-50 p-8 rounded-lg">
+                    <h1 class="text-4xl md:text-5xl font-bold mb-4">Premium Laboratory Equipment for Professionals</h1>
+                    <p class="text-xl mb-8">Trusted by hospitals, research facilities and clinics across the region. Quality equipment for accurate results.</p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#products" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-lg transition duration-300">Browse Products</a>
+                        <a href="#contact" class="bg-white hover:bg-gray-100 text-blue-800 font-bold py-3 px-6 rounded-lg transition duration-300">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Products Section -->
+        <section class="py-16 bg-white">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold text-center text-blue-800 mb-12">Featured Laboratory Equipment</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Product 1 -->
+                    <div class="product-card bg-white rounded-lg shadow-md overflow-hidden transition duration-300">
+                        <img src="https://images.unsplash.com/photo-1560672657-a0431178403f?ixlib=rb-4.0.3" alt="Professional Microscope" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-gray-800 mb-2">Professional Compound Microscope</h3>
+                            <p class="text-gray-600 mb-4">High-quality microscope with 1000x magnification, perfect for clinical and research applications.</p>
+                            <div class="flex justify-between items-center">
+                                <span class="text-2xl font-bold text-blue-600">$1,250.00</span>
+                                <button class="add-to-cart bg-blue-600 hover:bg-blue-700 text-white py-2 px-4 rounded-lg transition duration-300" data-id="1" data-name="Professional Compound Microscope" data-price="1250.00">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Product 2 -->
+                    <div class="product-card bg-white rounded-lg shadow-md overflow-hidden transition duration-300">
+                        <img src="https://images.unsplash.com/photo-1581093196277-5c0b2627567e?ixlib=rb-4.0.3" alt="Lab Test Kits" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-gray-800 mb-2">Complete Blood Test Kit (50 tests)</h3>
+                            <p class="text-gray-600 mb-4">Comprehensive blood test kit including all necessary reagents and controls for accurate results.</p>
+                            <div class="flex justify-between items-center">
+                                <span class="text-2xl font-bold text-blue-600">$320.00</span>
+                                <button class="add-to-cart bg-blue-600 hover:bg-blue-700 text-white py-2 px-4 rounded-lg transition duration-300" data-id="2" data-name="Complete Blood Test Kit (50 tests)" data-price="320.00">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Product 3 -->
+                    <div class="product-card bg-white rounded-lg shadow-md overflow-hidden transition duration-300">
+                        <img src="https://images.unsplash.com/photo-1581094271901-8022df4466f9?ixlib=rb-4.0.3" alt="Lab Glassware Set" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-gray-800 mb-2">Premium Lab Glassware Set</h3>
+                            <p class="text-gray-600 mb-4">Complete set of 24 borosilicate glass items including beakers, flasks, and graduated cylinders.</p>
+                            <div class="flex justify-between items-center">
+                                <span class="text-2xl font-bold text-blue-600">$175.00</span>
+                                <button class="add-to-cart bg-blue-600 hover:bg-blue-700 text-white py-2 px-4 rounded-lg transition duration-300" data-id="3" data-name="Premium Lab Glassware Set" data-price="175.00">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="text-center mt-12">
+                    <a href="#products" class="inline-block bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-lg transition duration-300">View All Products</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section class="py-16 bg-blue-50">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold text-center text-blue-800 mb-12">Why Choose Dr Mugabe Joshua Lab Supplies?</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                        <div class="text-blue-600 text-4xl mb-4">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Certified Quality</h3>
+                        <p class="text-gray-600">All our products meet international quality standards and certifications for laboratory use.</p>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                        <div class="text-blue-600 text-4xl mb-4">
+                            <i class="fas fa-shipping-fast"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Fast Delivery</h3>
+                        <p class="text-gray-600">We ensure prompt delivery of all orders with careful packaging to prevent damage.</p>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                        <div class="text-blue-600 text-4xl mb-4">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Expert Support</h3>
+                        <p class="text-gray-600">Our team of laboratory professionals is available to assist with product selection and technical questions.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section id="products" class="py-16 bg-white">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold text-center text-blue-800 mb-12">Our Laboratory Equipment Categories</h2>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+                    <!-- Category 1 -->
+                    <a href="#microscopes" class="category-card border border-gray-200 rounded-lg p-6 hover:shadow-md transition duration-300">
+                        <div class="flex items-center">
+                            <div class="bg-blue-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-microscope text-blue-600 text-2xl"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold text-gray-800">Microscopes</h3>
+                        </div>
+                    </a>
+                    
+                    <!-- Category 2 -->
+                    <a href="#test-kits" class="category-card border border-gray-200 rounded-lg p-6 hover:shadow-md transition duration-300">
+                        <div class="flex items-center">
+                            <div class="bg-blue-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-vial text-blue-600 text-2xl"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold text-gray-800">Test Kits</h3>
+                        </div>
+                    </a>
+                    
+                    <!-- Category 3 -->
+                    <a href="#glassware" class="category-card border border-gray-200 rounded-lg p-6 hover:shadow-md transition duration-300">
+                        <div class="flex items-center">
+                            <div class="bg-blue-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-flask text-blue-600 text-2xl"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold text-gray-800">Lab Glassware</h3>
+                        </div>
+                    </a>
+                    
+                    <!-- Category 4 -->
+                    <a href="#safety" class="category-card border border-gray-200 rounded-lg p-6 hover:shadow-md transition duration-300">
+                        <div class="flex items-center">
+                            <div class="bg-blue-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-shield-alt text-blue-600 text-2xl"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold text-gray-800">Safety Equipment</h3>
+                        </div>
+                    </a>
+                    
+                    <!-- Category 5 -->
+                    <a href="#chemicals" class="category-card border border-gray-200 rounded-lg p-6 hover:shadow-md transition duration-300">
+                        <div class="flex items-center">
+                            <div class="bg-blue-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-prescription-bottle-alt text-blue-600 text-2xl"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold text-gray-800">Chemicals</h3>
+                        </div>
+                    </a>
+                    
+                    <!-- Category 6 -->
+                    <a href="#machines" class="category-card border border-gray-200 rounded-lg p-6 hover:shadow-md transition duration-300">
+                        <div class="flex items-center">
+                            <div class="bg-blue-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-cogs text-blue-600 text-2xl"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold text-gray-800">Machines</h3>
+                        </div>
+                    </a>
+                </div>
+                
+                <!-- Product Listings -->
+                <div id="microscopes" class="mb-16">
+                    <h3 class="text-2xl font-bold text-blue-800 mb-6 pb-2 border-b border-gray-200">Microscopes</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <!-- Microscope 1 -->
+                        <div class="product-card bg-white rounded-lg shadow-md overflow-hidden transition duration-300">
+                            <img src="https://images.unsplash.com/photo-1560672657-a0431178403f?ixlib=rb-4.0.3" alt="Professional Microscope" class="w-full h-48 object-cover">
+                            <div class="p-6">
+                                <h4 class="text-lg font-semibold text-gray-800 mb-2">Professional Compound Microscope</h4>
+                                <p class="text-gray-600 mb-4">1000x magnification, LED illumination, mechanical stage.</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="text-xl font-bold text-blue-600">$1,250.00</span>
+                                    <button class="add-to-cart bg-blue-600 hover:bg-blue-700 text-white py-2 px-4 rounded-lg transition duration-300" data-id="1" data-name="Professional Compound Microscope" data-price="1250.00">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Microscope 2 -->
+                        <div class="product-card bg-white rounded-lg shadow-md overflow-hidden transition duration-300">
+                            <img src="https://images.unsplash.com/photo-1581093057306-d3075e9cd5ff?ixlib=rb-4.0.3" alt="Student Microscope" class="w-full h-48 object-cover">
+                            <div class="p-6">
+                                <h4 class="text-lg font-semibold text-gray-800 mb-2">Student Microscope</h4>
+                                <p class="text-gray-600 mb-4">400x magnification, perfect for schools and basic lab work.</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="text-xl font-bold text-blue-600">$450.00</span>
+                                    <button class="add-to-cart bg-blue-600 hover:bg-blue-700 text-white py-2 px-4 rounded-lg transition duration-300" data-id="4" data-name="Student Microscope" data-price="450.00">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Microscope 3 -->
+                        <div class="product-card bg-white rounded-lg shadow-md overflow-hidden transition duration-300">
+                            <img src="https://images.unsplash.com/photo-1581093057927-1c9a0e126b3b?ixlib=rb-4.0.3" alt="Digital Microscope" class="w-full h-48 object-cover">
+                            <div class="p-6">
+                                <h4 class="text-lg font-semibold text-gray-800 mb-2">Digital Microscope</h4>
+                                <p class="text-gray-600 mb-4">2000x magnification with USB connection for computer viewing.</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="text-xl font-bold text-blue-600">$1,850.00</span>
+                                    <button class="add-to-cart bg-blue-600 hover:bg-blue-700 text-white py-2 px-4 rounded-lg transition duration-300" data-id="5" data-name="Digital Microscope" data-price="1850.00">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- More product categories would follow the same pattern -->
+                <!-- For brevity, I'm showing just one category, but others would be similar -->
+                
+                <div class="text-center mt-8">
+                    <button class="bg-gray-200 hover:bg-gray-300 text-gray-800 font-bold py-3 px-8 rounded-lg transition duration-300">
+                        Load More Products
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="py-16 bg-blue-50">
+            <div class="container mx-auto px-4">
+                <div class="max-w-4xl mx-auto">
+                    <h2 class="text-3xl font-bold text-center text-blue-800 mb-12">About Dr Mugabe Joshua Lab Supplies</h2>
+                    
+                    <div class="bg-white rounded-lg shadow-md p-8 mb-8">
+                        <h3 class="text-2xl font-semibold text-blue-700 mb-4">Our Mission</h3>
+                        <p class="text-gray-700 mb-6">At Dr Mugabe Joshua Lab Supplies, we are committed to providing high-quality laboratory equipment and supplies to healthcare professionals, researchers, and educational institutions. Our mission is to support scientific advancement by offering reliable, precision instruments that meet the highest industry standards.</p>
+                        
+                        <h3 class="text-2xl font-semibold text-blue-700 mb-4">Our Story</h3>
+                        <p class="text-gray-700 mb-6">Founded in 2010 by Dr. Mugabe Joshua, a renowned pathologist with over 20 years of experience in clinical laboratories, our company was born out of a need for accessible, high-quality lab equipment in the region. What began as a small supplier has grown into one of the most trusted names in laboratory equipment distribution.</p>
+                        
+                        <h3 class="text-2xl font-semibold text-blue-700 mb-4">Why Choose Us</h3>
+                        <ul class="list-disc pl-6 text-gray-700 space-y-2 mb-6">
+                            <li>Direct partnerships with leading manufacturers worldwide</li>
+                            <li>Rigorous quality control on all products</li>
+                            <li>Technical support from laboratory professionals</li>
+                            <li>Competitive pricing without compromising quality</li>
+                            <li>Fast and reliable delivery across the region</li>
+                        </ul>
+                        
+                        <h3 class="text-2xl font-semibold text-blue-700 mb-4">Our Team</h3>
+                        <p class="text-gray-700">Our team consists of experienced laboratory technicians, biomedical engineers, and customer service professionals who understand your needs. We're not just salespeople - we're laboratory professionals who can provide expert advice on equipment selection and maintenance.</p>
+                    </div>
+                    
+                    <div class="bg-white rounded-lg shadow-md p-8">
+                        <h3 class="text-2xl font-semibold text-blue-700 mb-4">Quality Assurance</h3>
+                        <p class="text-gray-700 mb-6">All our products undergo strict quality control checks before being shipped to our customers. We only work with manufacturers who meet international standards such as ISO, CE, and FDA certifications where applicable.</p>
+                        
+                        <div class="flex flex-wrap justify-center gap-8 mt-8">
+                            <img src="https://via.placeholder.com/150x100?text=ISO+Certified" alt="ISO Certified" class="h-16 object-contain">
+                            <img src="https://via.placeholder.com/150x100?text=CE+Marked" alt="CE Marked" class="h-16 object-contain">
+                            <img src="https://via.placeholder.com/150x100?text=FDA+Approved" alt="FDA Approved" class="h-16 object-contain">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Us Section -->
+        <section id="contact" class="py-16 bg-white">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold text-center text-blue-800 mb-12">Contact Dr Mugabe Joshua Lab Supplies</h2>
+                
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                    <div class="bg-blue-50 rounded-lg shadow-md p-8">
+                        <h3 class="text-2xl font-semibold text-blue-700 mb-6">Get In Touch</h3>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="bg-blue-100 p-3 rounded-full mr-4">
+                                    <i class="fas fa-map-marker-alt text-blue-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Our Location</h4>
+                                    <p class="text-gray-600">123 Laboratory Avenue<br>Science Park District<br>Nairobi, Kenya</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="bg-blue-100 p-3 rounded-full mr-4">
+                                    <i class="fas fa-phone-alt text-blue-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Phone Numbers</h4>
+                                    <p class="text-gray-600">Main: +254 700 123 456<br>Support: +254 700 123 457</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="bg-blue-100 p-3 rounded-full mr-4">
+                                    <i class="fas fa-envelope text-blue-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Email Addresses</h4>
+                                    <p class="text-gray-600">Sales: sales@drmugabelabs.com<br>Support: support@drmugabelabs.com</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="bg-blue-100 p-3 rounded-full mr-4">
+                                    <i class="fas fa-clock text-blue-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Working Hours</h4>
+                                    <p class="text-gray-600">Monday - Friday: 8:00 AM - 5:00 PM<br>Saturday: 9:00 AM - 1:00 PM<br>Sunday: Closed</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-8">
+                            <h4 class="font-semibold text-gray-800 mb-4">Follow Us</h4>
+                            <div class="flex space-x-4">
+                                <a href="#" class="bg-blue-600 text-white p-3 rounded-full hover:bg-blue-700 transition duration-300">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                                <a href="#" class="bg-blue-400 text-white p-3 rounded-full hover:bg-blue-500 transition duration-300">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a href="#" class="bg-pink-600 text-white p-3 rounded-full hover:bg-pink-700 transition duration-300">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="#" class="bg-blue-700 text-white p-3 rounded-full hover:bg-blue-800 transition duration-300">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white rounded-lg shadow-md p-8 border border-gray-200">
+                        <h3 class="text-2xl font-semibold text-blue-700 mb-6">Send Us a Message</h3>
+                        <form id="contact-form" class="space-y-4">
+                            <div>
+                                <label for="name" class="block text-gray-700 font-medium mb-2">Your Name</label>
+                                <input type="text" id="name" name="name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500" required>
+                            </div>
+                            
+                            <div>
+                                <label for="email" class="block text-gray-700 font-medium mb-2">Email Address</label>
+                                <input type="email" id="email" name="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500" required>
+                            </div>
+                            
+                            <div>
+                                <label for="phone" class="block text-gray-700 font-medium mb-2">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+                            </div>
+                            
+                            <div>
+                                <label for="subject" class="block text-gray-700 font-medium mb-2">Subject</label>
+                                <select id="subject" name="subject" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+                                    <option value="general">General Inquiry</option>
+                                    <option value="products">Product Information</option>
+                                    <option value="support">Technical Support</option>
+                                    <option value="order">Order Inquiry</option>
+                                </select>
+                            </div>
+                            
+                            <div>
+                                <label for="message" class="block text-gray-700 font-medium mb-2">Your Message</label>
+                                <textarea id="message" name="message" rows="5" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500" required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-lg transition duration-300 w-full">
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Shopping Cart Modal -->
+        <div id="cart-modal" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden">
+            <div class="absolute right-0 top-0 h-full w-full max-w-md bg-white shadow-xl overflow-y-auto">
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-6">
+                        <h2 class="text-2xl font-bold text-gray-800">Your Shopping Cart</h2>
+                        <button id="close-cart" class="text-gray-500 hover:text-gray-700">
+                            <i class="fas fa-times text-2xl"></i>
+                        </button>
+                    </div>
+                    
+                    <div id="cart-items" class="space-y-4 mb-6">
+                        <!-- Cart items will be dynamically inserted here -->
+                        <div class="text-center py-8 text-gray-500" id="empty-cart-message">
+                            <i class="fas fa-shopping-cart text-4xl mb-4"></i>
+                            <p>Your cart is empty</p>
+                        </div>
+                    </div>
+                    
+                    <div class="border-t border-gray-200 pt-4">
+                        <div class="flex justify-between mb-2">
+                            <span class="font-medium text-gray-700">Subtotal:</span>
+                            <span id="cart-subtotal" class="font-bold">$0.00</span>
+                        </div>
+                        <div class="flex justify-between mb-4">
+                            <span class="font-medium text-gray-700">Shipping:</span>
+                            <span id="cart-shipping" class="font-bold">Calculated at checkout</span>
+                        </div>
+                        <div class="flex justify-between text-lg font-bold text-blue-800 mb-6">
+                            <span>Total:</span>
+                            <span id="cart-total">$0.00</span>
+                        </div>
+                        
+                        <div class="space-y-3">
+                            <a href="#checkout" id="checkout-btn" class="block bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded-lg text-center transition duration-300 disabled:opacity-50 disabled:cursor-not-allowed" disabled>
+                                Proceed to Checkout
+                            </a>
+                            <a href="#products" class="block bg-gray-200 hover:bg-gray-300 text-gray-800 font-bold py-3 px-4 rounded-lg text-center transition duration-300">
+                                Continue Shopping
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-blue-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <i class="fas fa-flask text-blue-300 text-2xl"></i>
+                        <span class="text-xl font-bold">Dr Mugabe Joshua Lab Supplies</span>
+                    </div>
+                    <p class="text-blue-200 mb-4">Your trusted partner for high-quality laboratory equipment and supplies.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-blue-200 hover:text-white transition duration-300">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-blue-200 hover:text-white transition duration-300">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-blue-200 hover:text-white transition duration-300">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="text-blue-200 hover:text-white transition duration-300">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-blue-200 hover:text-white transition duration-300">Home</a></li>
+                        <li><a href="#products" class="text-blue-200 hover:text-white transition duration-300">Products</a></li>
+                        <li><a href="#about" class="text-blue-200 hover:text-white transition duration-300">About Us</a></li>
+                        <li><a href="#contact" class="text-blue-200 hover:text-white transition duration-300">Contact</a></li>
+                        <li><a href="#cart" class="text-blue-200 hover:text-white transition duration-300">My Cart</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Products</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#microscopes" class="text-blue-200 hover:text-white transition duration-300">Microscopes</a></li>
+                        <li><a href="#test-kits" class="text-blue-200 hover:text-white transition duration-300">Test Kits</a></li>
+                        <li><a href="#glassware" class="text-blue-200 hover:text-white transition duration-300">Lab Glassware</a></li>
+                        <li><a href="#safety" class="text-blue-200 hover:text-white transition duration-300">Safety Equipment</a></li>
+                        <li><a href="#chemicals" class="text-blue-200 hover:text-white transition duration-300">Chemicals</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Legal</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-blue-200 hover:text-white transition duration-300">Terms & Conditions</a></li>
+                        <li><a href="#" class="text-blue-200 hover:text-white transition duration-300">Privacy Policy</a></li>
+                        <li><a href="#" class="text-blue-200 hover:text-white transition duration-300">Shipping Policy</a></li>
+                        <li><a href="#" class="text-blue-200 hover:text-white transition duration-300">Return Policy</a></li>
+                        <li><a href="#" class="text-blue-200 hover:text-white transition duration-300">Warranty Information</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-blue-800 mt-12 pt-8 text-center text-blue-300">
+                <p>&copy; 2023 Dr Mugabe Joshua Lab Supplies. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Shopping cart functionality
+        let cart = [];
+        
+        // Load cart from localStorage if available
+        if (localStorage.getItem('cart')) {
+            cart = JSON.parse(localStorage.getItem('cart'));
+            updateCartCount();
+        }
+        
+        // Add to cart buttons
+        document.querySelectorAll('.add-to-cart').forEach(button => {
+            button.addEventListener('click', function() {
+                const id = this.getAttribute('data-id');
+                const name = this.getAttribute('data-name');
+                const price = parseFloat(this.getAttribute('data-price'));
+                
+                // Check if item already in cart
+                const existingItem = cart.find(item => item.id === id);
+                
+                if (existingItem) {
+                    existingItem.quantity += 1;
+                } else {
+                    cart.push({
+                        id,
+                        name,
+                        price,
+                        quantity: 1
+                    });
+                }
+                
+                // Save to localStorage
+                localStorage.setItem('cart', JSON.stringify(cart));
+                
+                updateCartCount();
+                showCartNotification(name);
+            });
+        });
+        
+        // Update cart count display
+        function updateCartCount() {
+            const count = cart.reduce((total, item) => total + item.quantity, 0);
+            document.getElementById('cart-count').textContent = count;
+            document.getElementById('mobile-cart-count').textContent = count;
+            
+            // Enable/disable checkout button
+            document.getElementById('checkout-btn').disabled = count === 0;
+        }
+        
+        // Show notification when item added to cart
+        function showCartNotification(productName) {
+            const notification = document.createElement('div');
+            notification.className = 'fixed bottom-4 right-4 bg-green-500 text-white px-6 py-3 rounded-lg shadow-lg flex items-center';
+            notification.innerHTML = `
+                <i class="fas fa-check-circle mr-2"></i>
+                ${productName} added to cart!
+            `;
+            
+            document.body.appendChild(notification);
+            
+            setTimeout(() => {
+                notification.classList.add('opacity-0', 'transition-opacity', 'duration-300');
+                setTimeout(() => notification.remove(), 300);
+            }, 3000);
+        }
+        
+        // Cart modal functionality
+        const cartModal = document.getElementById('cart-modal');
+        const closeCartBtn = document.getElementById('close-cart');
+        
+        // Open cart when cart link is clicked
+        document.querySelectorAll('[href="#cart"]').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                openCartModal();
+            });
+        });
+        
+        // Close cart modal
+        closeCartBtn.addEventListener('click', closeCartModal);
+        
+        // Close modal when clicking outside
+        cartModal.addEventListener('click', function(e) {
+            if (e.target === cartModal) {
+                closeCartModal();
+            }
+        });
+        
+        function openCartModal() {
+            renderCartItems();
+            cartModal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+        
+        function closeCartModal() {
+            cartModal.classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+        
+        // Render cart items in modal
+        function renderCartItems() {
+            const cartItemsContainer = document.getElementById('cart-items');
+            const emptyCartMessage = document.getElementById('empty-cart-message');
+            
+            if (cart.length === 0) {
+                emptyCartMessage.classList.remove('hidden');
+                cartItemsContainer.innerHTML = '';
+                document.getElementById('cart-subtotal').textContent = '$0.00';
+                document.getElementById('cart-total').textContent = '$0.00';
+                return;
+            }
+            
+            emptyCartMessage.classList.add('hidden');
+            
+            let html = '';
+            let subtotal = 0;
+            
+            cart.forEach(item => {
+                const itemTotal = item.price * item.quantity;
+                subtotal += itemTotal;
+                
+                html += `
+                    <div class="flex justify-between items-start border-b border-gray-200 pb-4">
+                        <div class="flex-1">
+                            <h4 class="font-medium text-gray-800">${item.name}</h4>
+                            <div class="flex items-center mt-2">
+                                <button class="quantity-btn decrease-quantity text-gray-500 hover:text-blue-600 mr-2" data-id="${item.id}">
+                                    <i class="fas fa-minus text-sm"></i>
+                                </button>
+                                <span class="quantity text-gray-700">${item.quantity}</span>
+                                <button class="quantity-btn increase-quantity text-gray-500 hover:text-blue-600 ml-2" data-id="${item.id}">
+                                    <i class="fas fa-plus text-sm"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="text-right">
+                            <span class="block font-bold text-blue-600">$${(item.price * item.quantity).toFixed(2)}</span>
+                            <button class="cart-item-remove text-xs text-gray-500 hover:text-red-500 mt-1" data-id="${item.id}">
+                                <i class="fas fa-trash-alt mr-1"></i> Remove
+                            </button>
+                        </div>
+                    </div>
+                `;
+            });
+            
+            cartItemsContainer.innerHTML = html;
+            document.getElementById('cart-subtotal').textContent = `$${subtotal.toFixed(2)}`;
+            document.getElementById('cart-total').textContent = `$${subtotal.toFixed(2)}`;
+            
+            // Add event listeners to quantity buttons
+            document.querySelectorAll('.quantity-btn').forEach(button => {
+                button.addEventListener('click', function() {
+                    const id = this.getAttribute('data-id');
+                    const isIncrease = this.classList.contains('increase-quantity');
+                    updateCartItemQuantity(id, isIncrease);
+                });
+            });
+            
+            // Add event listeners to remove buttons
+            document.querySelectorAll('.cart-item-remove').forEach(button => {
+                button.addEventListener('click', function() {
+                    const id = this.getAttribute('data-id');
+                    removeCartItem(id);
+                });
+            });
+        }
+        
+        // Update item quantity in cart
+        function updateCartItemQuantity(id, isIncrease) {
+            const item = cart.find(item => item.id === id);
+            
+            if (item) {
+                if (isIncrease) {
+                    item.quantity += 1;
+                } else {
+                    if (item.quantity > 1) {
+                        item.quantity -= 1;
+                    } else {
+                        // If quantity would go to 0, remove the item
+                        removeCartItem(id);
+                        return;
+                    }
+                }
+                
+                // Save to localStorage
+                localStorage.setItem('cart', JSON.stringify(cart));
+                
+                // Update UI
+                renderCartItems();
+                updateCartCount();
+            }
+        }
+        
+        // Remove item from cart
+        function removeCartItem(id) {
+            cart = cart.filter(item => item.id !== id);
+            
+            // Save to localStorage
+            localStorage.setItem('cart', JSON.stringify(cart));
+            
+            // Update UI
+            renderCartItems();
+            updateCartCount();
+        }
+        
+        // Contact form submission
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form values
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const phone = document.getElementById('phone').value;
+            const subject = document.getElementById('subject').value;
+            const message = document.getElementById('message').value;
+            
+            // Here you would typically send this data to a server
+            // For this demo, we'll just show a success message
+            alert(`Thank you, ${name}! Your message has been sent. We'll get back to you soon.`);
+            
+            // Reset form
+            this.reset();
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                if (this.getAttribute('href') === '#cart') return;
+                
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    targetElement.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
